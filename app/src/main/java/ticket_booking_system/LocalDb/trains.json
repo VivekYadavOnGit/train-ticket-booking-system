@@ -1,0 +1,55 @@
+[
+  {
+    "train": {
+      "train_id": "train000",
+      "train-no": "00000",
+      "seats": [
+        [0,0,0,0,0,0],
+        [0,0,0,0,0,0],
+        [0,0,0,0,0,0],
+        [0,0,0,0,0,0]
+      ],
+      "stations_times": {
+        "Mumbai": "22:45:00",
+        "Bhusawal": "22:45:00",
+        "Itarsi": "22:45:00",
+        "Prayagraj": "22:45:00",
+        "Varanasi": "22:45:00"
+      },
+      "stations": [
+        "Mumbai",
+        "Bhusawal",
+        "Itarsi",
+        "Prayagraj",
+        "Varanasi"
+      ]
+    }
+  },
+
+  {
+    "train": {
+      "train_id": "train001",
+      "train-no": "00001",
+      "seats": [
+        [0,0,0,0,0,0],
+        [0,0,0,0,0,0],
+        [0,0,0,0,0,0],
+        [0,0,0,0,0,0]
+      ],
+      "stations_times": {
+        "Mumbai": "22:45:00",
+        "Bhusawal": "22:45:00",
+        "Itarsi": "22:45:00",
+        "Prayagraj": "22:45:00",
+        "Varanasi": "22:45:00"
+      },
+      "stations": [
+        "Mumbai",
+        "Bhusawal",
+        "Itarsi",
+        "Prayagraj",
+        "Varanasi"
+      ]
+    }
+  }
+]

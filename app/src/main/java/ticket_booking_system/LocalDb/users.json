@@ -1,0 +1,31 @@
+[
+  {
+    "user_id": "user123",
+    "name": "Vivek Yadav",
+    "hashed_password": "password",
+    "ticket_booked": [
+      {
+        "source": "Mumbai",
+        "destination": "Varanasi",
+        "date_of_travel": "2025-10-08T18:30:00Z",
+        "train": {
+          "train_id": "train123",
+          "train-no": "12345",
+          "seats": [
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0],
+            [0,0,0,0,0,0]
+          ],
+          "stations": {
+            "Mumbai": "22:45:00",
+            "Bhusawal": "22:45:00",
+            "Itarsi": "22:45:00",
+            "Prayagraj": "22:45:00",
+            "Varanasi": "22:45:00"
+          }
+        }
+      }
+    ]
+  }
+]
